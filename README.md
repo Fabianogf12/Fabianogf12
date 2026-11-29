@@ -36,7 +36,7 @@ Desenvolvo competências em **Data Analytics e Business Intelligence**, conectan
 | Experiência corporativa | 11+ anos |
 | Carteira operacional ativa | 40 a 50 chamados |
 | Produtividade operacional | 10 a 15 chamados encerrados por dia |
-| Capacitação profissional | Aproximadamente 10 colaboradores |
+| Capacitação profissional | Aproximadamente 50 colaboradores |
 
 ---
 
