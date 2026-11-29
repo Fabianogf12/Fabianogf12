@@ -1,149 +1,132 @@
+
 <p align="center">
-  <img 
-    src="https://raw.githubusercontent.com/Fabianogf12/Fabianogf12/main/Baner%20Perfil.png" 
-    alt="Portfólio de Fabiano Ferreira em Dados, BI, Inteligência Artificial e Automação"
-  />
+  <img src="https://raw.githubusercontent.com/Fabianogf12/Fabianogf12/main/Baner%20Perfil.png" alt="Fabiano Ferreira | Portfólio profissional" width="100%" />
 </p>
 
-# Fabiano Ferreira
+<h1 align="center">Fabiano Ferreira</h1>
 
-### Analista de Operações | Customer Experience | Dados • BI • IA
+<h3 align="center">
+Data Analytics | Business Intelligence | Customer Experience
+</h3>
 
-Profissional com mais de **10 anos de experiência na TIM Brasil**, combinando conhecimento operacional, análise de dados, indicadores, investigação de causa raiz e melhoria contínua de processos.
+<p align="center">
+Análise de Processos • Indicadores de Desempenho • Inteligência Operacional
+</p>
 
-Atualmente, desenvolvo minha especialização em **SQL Server, Power BI, Inteligência Artificial e Automação**, conectando experiência de negócio a soluções orientadas por dados.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fabiano_Ferreira-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabianoferreira-bi)
-[![GitHub](https://img.shields.io/badge/GitHub-Fabianogf12-181717?style=flat&logo=github&logoColor=white)](https://github.com/Fabianogf12)
-
----
-
-## 👨‍💻 Sobre mim
-
-Atuo na área de **Customer Experience e Operações da TIM Brasil**, atualmente em backoffice jurídico, com foco no cumprimento de demandas, análise sistêmica e acompanhamento de prazos.
-
-Minha rotina profissional envolve:
-
-- análise e tratamento de demandas complexas;
-- investigação de inconsistências e causas raiz;
-- cruzamento e validação de informações;
-- acompanhamento de SLA, aging e prazos operacionais;
-- elaboração de registros, dossiês e documentação;
-- interação com áreas internas para resolução de problemas;
-- organização de dados e controles de acompanhamento;
-- identificação de oportunidades de melhoria.
-
-Minha experiência me permite compreender os problemas antes de escolher a tecnologia. Por isso, direciono meus estudos e projetos para a aplicação prática de **Dados, Business Intelligence, Inteligência Artificial e Automação** em cenários operacionais reais.
+<p align="center">
+  <a href="https://www.linkedin.com/in/fabianoferreira-bi">
+    <img src="https://img.shields.io/badge/LinkedIn-Fabiano_Ferreira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 
 ---
 
-## 🛠️ Competências
+## Sobre mim
 
-| Área | Conhecimentos |
+Profissional com mais de **11 anos de experiência na TIM Brasil**, com atuação em Customer Experience (CX), análise de processos, investigação de falhas, monitoramento de indicadores e controle operacional.
+
+Minha trajetória profissional envolve a análise de demandas complexas, validação de evidências, investigação de causas raiz, acompanhamento de prazos críticos e identificação de oportunidades de melhoria.
+
+Desenvolvo competências em **Data Analytics e Business Intelligence**, conectando experiência de negócio a soluções analíticas que apoiem a tomada de decisão e a eficiência operacional.
+
+### Experiência profissional em números
+
+| Indicador | Experiência |
 |---|---|
-| **Operações e CX** | Análise de demandas, causa raiz, SLA, aging, documentação e melhoria de processos |
-| **Excel** | Tabelas estruturadas, fórmulas, análise de dados, dashboards e controles operacionais |
-| **Power BI** | Tratamento de dados, modelagem básica, KPIs, visualizações e DAX inicial |
-| **SQL** | SELECT, filtros, ordenação, agregações, JOINs e modelagem relacional |
-| **SQL Server** | Ambiente de estudos e desenvolvimento de consultas em T-SQL |
-| **Python** | Fundamentos, manipulação de dados e automações simples |
-| **Inteligência Artificial** | IA generativa, engenharia de prompts e aplicação de IA em tarefas profissionais |
-| **Git e GitHub** | Versionamento, organização de repositórios e documentação de projetos |
+| Experiência corporativa | 11+ anos |
+| Carteira operacional ativa | 40 a 50 chamados |
+| Produtividade operacional | 10 a 15 chamados encerrados por dia |
+| Capacitação profissional | Aproximadamente 10 colaboradores |
 
 ---
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
-### 📊 Aging e Indicadores Operacionais
+| Projeto | Aplicação | Tecnologias |
+|---|---|---|
+| [Aging e Indicadores Operacionais](https://github.com/Fabianogf12/aging-indicadores-operacionais) | Acompanhamento de demandas, aging, prazos e indicadores operacionais | Excel |
+| [Dashboard Comercial](https://github.com/Fabianogf12/excel-sales-dashboard) | Análise de vendas, metas e desempenho comercial | Excel |
+| [Modelagem de Banco de Dados](https://github.com/Fabianogf12/modelo-logico-ecommerce) | Modelagem relacional e regras de negócio de um e-commerce | MySQL Workbench |
+| [Laboratório de IA com Azure](https://github.com/Fabianogf12/azure-ai-speech-language-lab) | Reconhecimento de fala e processamento de linguagem natural | Azure AI |
 
-Ferramenta desenvolvida em Excel para organizar, classificar e acompanhar demandas por faixa de aging, status e prazo operacional.
-
-**Competências aplicadas:** Excel, indicadores, organização de dados e análise operacional.
-
-[🔗 Acessar o projeto](https://github.com/Fabianogf12/aging-indicadores-operacionais)
-
----
-
-### 📈 Dashboard Comercial em Excel
-
-Dashboard para acompanhamento de vendas, metas e desempenho comercial, desenvolvido com foco na transformação de dados em informações úteis para tomada de decisão.
-
-**Competências aplicadas:** Excel, análise de dados, KPIs e visualização de informações.
-
-[🔗 Acessar o projeto](https://github.com/Fabianogf12/excel-sales-dashboard)
+[Explorar todos os projetos](https://github.com/Fabianogf12?tab=repositories)
 
 ---
 
-### 🛒 Modelagem de Banco de Dados para E-commerce
+## Tecnologias e ferramentas
 
-Projeto de modelagem lógica de um banco de dados para e-commerce, contemplando entidades, atributos, relacionamentos e regras de negócio.
+<p align="center">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
 
-**Competências aplicadas:** modelagem relacional, banco de dados, SQL e MySQL Workbench.
+### Competências técnicas
 
-[🔗 Acessar o projeto](https://github.com/Fabianogf12/modelo-logico-ecommerce)
+| Tecnologia | Conhecimentos |
+|---|---|
+| Power BI | Power Query, dashboards, modelagem de dados e fundamentos de DAX |
+| SQL Server | Consultas T-SQL, filtros, agregações e JOINs |
+| Excel | Fórmulas, dashboards, indicadores e controles operacionais |
+| Python | Fundamentos e manipulação de dados com Pandas |
+| Power Automate | Fundamentos de automação de processos |
+| Git e GitHub | Versionamento e documentação de projetos |
 
----
+### Competências de negócio
 
-### 🧠 Laboratório de IA com Azure
-
-Documentação de atividades práticas realizadas com os serviços Azure Speech Studio e Language Studio, explorando recursos de inteligência artificial voltados para fala e linguagem natural.
-
-**Competências aplicadas:** Azure AI, processamento de linguagem natural, reconhecimento de fala e documentação técnica.
-
-[🔗 Acessar o projeto](https://github.com/Fabianogf12/azure-ai-speech-language-lab)
-
----
-
-## 📚 Foco atual de desenvolvimento
-
-Atualmente, estou aprofundando meus conhecimentos em:
-
-- **SQL Server e T-SQL** para consultas, tratamento e análise de dados;
-- **Power BI** para criação de dashboards e indicadores;
-- **Power Platform** para automação de processos corporativos;
-- **Python** para manipulação de dados e automações;
-- **Inteligência Artificial aplicada aos negócios**;
-- integração entre dados, operações e tomada de decisão.
-
-Meu próximo projeto será uma solução integrada para acompanhamento de **SLA e aging**, utilizando banco de dados, indicadores e visualização analítica.
-
----
-
-## 🎓 Formação
-
-### Tecnólogo em Análise e Desenvolvimento de Sistemas
-
-**Centro Universitário Celso Lisboa**
-
-Graduação em andamento, atualmente na etapa **5 de 6**.
+- Customer Experience (CX)
+- Análise de processos e melhoria contínua
+- Investigação de causa raiz (RCA)
+- Monitoramento de indicadores (KPIs)
+- Controle de SLA e aging
+- Análise e validação de evidências
+- Inteligência operacional
+- Resolução de problemas complexos
+- Treinamento e desenvolvimento de colaboradores
 
 ---
 
-## 🏅 Certificações e estudos
+## Formação acadêmica
 
-- **Google AI Professional Certificate** — concluído;
-- **Google Data Analytics: Share Data Through the Art of Visualization** — concluído;
-- **Google Technical Support Fundamentals** — concluído;
-- **The Bits and Bytes of Computer Networking — Google** — concluído;
-- **Microsoft Azure AI Fundamentals — AI-900** — formação concluída;
-- **IBM Generative AI: Prompt Engineering Basics** — em andamento;
-- estudos complementares em **SQL, Power BI, Python, Git e análise de dados**.
+**Tecnólogo em Análise e Desenvolvimento de Sistemas**
+
+Centro Universitário Celso Lisboa
+
+2024 – 2027 | Graduação em andamento — 5º semestre de 6
 
 ---
 
-## 🎯 Objetivo profissional
+## Certificações
 
-Atuar na interseção entre **Operações, Dados, BI, Inteligência Artificial e Automação**, desenvolvendo soluções que:
-
-- aumentem a eficiência operacional;
-- reduzam atividades manuais e retrabalho;
-- ampliem a visibilidade dos indicadores;
-- apoiem decisões orientadas por dados;
-- melhorem a experiência de clientes e equipes.
+- Google Data Analytics Professional Certificate
+- Google AI Professional Certificate
+- ITIL® 4 Foundation
+- AI for App Deployment — Google
+- Google Technical Support Fundamentals
 
 ---
 
-## 📫 Contato
+## Desenvolvimento profissional
 
-- **LinkedIn:** [linkedin.com/in/fabianoferreira-bi](https://www.linkedin.com/in/fabianoferreira-bi)
-- **GitHub:** [github.com/Fabianogf12](https://github.com/Fabianogf12)
+Atualmente, desenvolvo projetos práticos com foco em:
+
+- Business Intelligence e análise de dados;
+- modelagem e consultas em bancos de dados;
+- dashboards e indicadores de desempenho;
+- inteligência e eficiência operacional;
+- automação de processos;
+- análise da experiência do cliente.
+
+---
+
+<p align="center">
+  <strong>Dados, tecnologia e conhecimento de negócio aplicados à resolução de problemas.</strong>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/fabianoferreira-bi">LinkedIn</a> |
+  <a href="https://github.com/Fabianogf12?tab=repositories">Portfólio de projetos</a>
+</p>
