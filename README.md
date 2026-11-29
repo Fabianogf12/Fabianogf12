@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/Fabianogf12/Fabianogf12/main/Baner%20Perfil.png" alt="Fabiano Ferreira | Portfólio profissional" width="100%" />
 </p>
