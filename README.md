@@ -1,5 +1,6 @@
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Fabianogf12/Fabianogf12/main/Baner%20Perfil.png" alt="Fabiano Ferreira | Portfólio profissional" width="100%" />
+  <img src="./banner-perfil.png" alt="Fabiano Ferreira | Data Analytics & Business Intelligence" width="100%" />
 </p>
 
 <h1 align="center">Fabiano Ferreira</h1>
