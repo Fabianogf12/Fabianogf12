@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./banner-perfil.png" alt="Fabiano Ferreira | Data Analytics & Business Intelligence" width="100%" />
+  <img src="./banner-perfil.png" alt="Fabiano Ferreira | Data Analytics & Business Intelligence" width="100%"/>
 </p>
 
 <h1 align="center">Fabiano Ferreira</h1>
@@ -17,6 +17,9 @@ Análise de Processos • Indicadores de Desempenho • Inteligência Operaciona
   <a href="https://www.linkedin.com/in/fabianoferreira-bi">
     <img src="https://img.shields.io/badge/LinkedIn-Fabiano_Ferreira-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+  <a href="https://github.com/Fabianogf12?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Portfólio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </p>
 
 ---
@@ -25,9 +28,9 @@ Análise de Processos • Indicadores de Desempenho • Inteligência Operaciona
 
 Profissional com mais de **11 anos de experiência na TIM Brasil**, com atuação em Customer Experience (CX), análise de processos, investigação de falhas, monitoramento de indicadores e controle operacional.
 
-Minha trajetória profissional envolve a análise de demandas complexas, validação de evidências, investigação de causas raiz, acompanhamento de prazos críticos e identificação de oportunidades de melhoria.
+Minha experiência envolve a análise de demandas complexas, reconstrução da jornada do cliente, validação de evidências, investigação de causas raiz, acompanhamento de prazos críticos e identificação de oportunidades de melhoria.
 
-Desenvolvo competências em **Data Analytics e Business Intelligence**, conectando experiência de negócio a soluções analíticas que apoiem a tomada de decisão e a eficiência operacional.
+Desenvolvo competências em **Data Analytics e Business Intelligence**, conectando conhecimento de negócio, experiência corporativa e tecnologia para apoiar a tomada de decisão e a eficiência operacional.
 
 ### Experiência profissional em números
 
@@ -40,16 +43,18 @@ Desenvolvo competências em **Data Analytics e Business Intelligence**, conectan
 
 ---
 
-## Projetos em destaque
+## Portfólio de projetos
+
+Projetos voltados à aplicação prática de dados, tecnologia, modelagem e conhecimento de negócio.
 
 | Projeto | Aplicação | Tecnologias |
 |---|---|---|
-| [Aging e Indicadores Operacionais](https://github.com/Fabianogf12/aging-indicadores-operacionais) | Acompanhamento de demandas, aging, prazos e indicadores operacionais | Excel |
-| [Dashboard Comercial](https://github.com/Fabianogf12/excel-sales-dashboard) | Análise de vendas, metas e desempenho comercial | Excel |
-| [Modelagem de Banco de Dados](https://github.com/Fabianogf12/modelo-logico-ecommerce) | Modelagem relacional e regras de negócio de um e-commerce | MySQL Workbench |
-| [Laboratório de IA com Azure](https://github.com/Fabianogf12/azure-ai-speech-language-lab) | Reconhecimento de fala e processamento de linguagem natural | Azure AI |
+| [Excel Sales Dashboard](https://github.com/Fabianogf12/excel-sales-dashboard) | Análise comercial, vendas, metas e indicadores de desempenho | Excel |
+| [E-commerce Database Model](https://github.com/Fabianogf12/ecommerce-database-model) | Modelagem relacional e regras de negócio para comércio eletrônico | MySQL Workbench |
+| [OficinaTech Database Model](https://github.com/Fabianogf12/oficinatech-database-model) | Modelagem conceitual para gestão de ordens de serviço | brModelo |
+| [Azure AI Speech & Language Lab](https://github.com/Fabianogf12/azure-ai-speech-language-lab) | Síntese de fala, processamento de linguagem natural e análise de sentimentos | Azure AI |
 
-[Explorar todos os projetos](https://github.com/Fabianogf12?tab=repositories)
+[Explorar todos os repositórios](https://github.com/Fabianogf12?tab=repositories)
 
 ---
 
@@ -60,32 +65,40 @@ Desenvolvo competências em **Data Analytics e Business Intelligence**, conectan
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logoColor=white"/>
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
 
-### Competências técnicas
+### Conhecimentos técnicos
 
 | Tecnologia | Conhecimentos |
 |---|---|
-| Power BI | Power Query, dashboards, modelagem de dados e fundamentos de DAX |
+| Excel | Fórmulas, tabelas dinâmicas, dashboards, indicadores e controles operacionais |
+| Power BI | Power Query, visualização, modelagem de dados e fundamentos de DAX |
 | SQL Server | Consultas T-SQL, filtros, agregações e JOINs |
-| Excel | Fórmulas, dashboards, indicadores e controles operacionais |
+| MySQL Workbench | Modelagem de bancos de dados relacionais |
 | Python | Fundamentos e manipulação de dados com Pandas |
 | Power Automate | Fundamentos de automação de processos |
+| Azure AI | Fundamentos de IA, síntese de fala e análise de sentimentos |
 | Git e GitHub | Versionamento e documentação de projetos |
 
-### Competências de negócio
+---
 
-- Customer Experience (CX)
-- Análise de processos e melhoria contínua
-- Investigação de causa raiz (RCA)
-- Monitoramento de indicadores (KPIs)
-- Controle de SLA e aging
-- Análise e validação de evidências
-- Inteligência operacional
-- Resolução de problemas complexos
-- Treinamento e desenvolvimento de colaboradores
+## Competências profissionais
+
+- Customer Experience (CX).
+- Análise de processos e melhoria contínua.
+- Análise da jornada do cliente.
+- Investigação de causa raiz (RCA).
+- Monitoramento de indicadores (KPIs).
+- Controle de SLA e aging.
+- Análise e validação de evidências.
+- Inteligência operacional.
+- Resolução de problemas complexos.
+- Treinamento e desenvolvimento de colaboradores.
+- Interface com áreas de negócio.
 
 ---
 
@@ -95,7 +108,7 @@ Desenvolvo competências em **Data Analytics e Business Intelligence**, conectan
 
 Centro Universitário Celso Lisboa
 
-2024 – 2027 | Graduação em andamento — 5º semestre de 6
+2024 – 2027 | Graduação em andamento
 
 ---
 
@@ -111,14 +124,15 @@ Centro Universitário Celso Lisboa
 
 ## Desenvolvimento profissional
 
-Atualmente, desenvolvo projetos práticos com foco em:
+Atualmente, direciono meus estudos e projetos práticos para:
 
-- Business Intelligence e análise de dados;
-- modelagem e consultas em bancos de dados;
-- dashboards e indicadores de desempenho;
-- inteligência e eficiência operacional;
-- automação de processos;
-- análise da experiência do cliente.
+- Business Intelligence e Data Analytics.
+- Modelagem e consultas em bancos de dados.
+- Tratamento e visualização de dados.
+- Dashboards e indicadores de desempenho.
+- Inteligência e eficiência operacional.
+- Automação de processos.
+- Análise da experiência do cliente.
 
 ---
 
